@@ -13,7 +13,7 @@ jobs:
     with:
       user: "JaCraig"
       user-email: "JaCraig@users.noreply.github.com"
-      coveralls-upload: "./TESTDIRECTORY/TestResults-9.0.x/coverage.net9.0.info"
+      coveralls-upload: "./TESTDIRECTORY/TestResults-10.0.x/coverage.net10.0.info"
       test-filter: "TEST-PROJECT-NAME"
     secrets:
       PERSONAL_ACCESS_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
